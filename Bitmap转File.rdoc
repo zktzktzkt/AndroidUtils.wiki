@@ -11,7 +11,7 @@
         bos.close();
         return myCaptureFile.getAbsolutePath();
     }
---------------------------------
+
   public static boolean bitmap2File(Bitmap bitmap, File imageFile) {
         OutputStream os;
         try {
