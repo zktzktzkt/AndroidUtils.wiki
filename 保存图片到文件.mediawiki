@@ -11,3 +11,18 @@
         bos.close();
         return myCaptureFile.getAbsolutePath();
     }
+
+///////////////////////////////////////////////////
+  public static boolean bitmap2File(Bitmap bitmap, File imageFile) {
+        OutputStream os;
+        try {
+            os = new FileOutputStream(imageFile);
+            boolean isOK = bitmap.compress(Bitmap.CompressFormat.JPEG, 100, os);
+            os.flush();
+            os.close();
+            return isOK;
+        } catch (Exception e) {
+            e.printStackTrace();
+            return false;
+        }
+    }
