@@ -12,7 +12,7 @@
         return myCaptureFile.getAbsolutePath();
     }
 
-------------------------------分割线------------------------------------------------------
+//------------------------------分割线------------------------------------------------------
   public static boolean bitmap2File(Bitmap bitmap, File imageFile) {
         OutputStream os;
         try {
