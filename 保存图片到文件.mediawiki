@@ -1,0 +1,13 @@
+    public String saveFile(Bitmap bm, String fileName) throws IOException {
+        String path = getFilesDir() +"/temp/";
+        File dirFile = new File(path);
+        if(!dirFile.exists()){
+            dirFile.mkdir();
+        }
+        File myCaptureFile = new File(path + fileName);
+        BufferedOutputStream bos = new BufferedOutputStream(new FileOutputStream(myCaptureFile));
+        bm.compress(Bitmap.CompressFormat.JPEG, 100, bos);
+        bos.flush();
+        bos.close();
+        return myCaptureFile.getAbsolutePath();
+    }
