@@ -9,7 +9,6 @@
         bm.compress(Bitmap.CompressFormat.JPEG, 100, bos);
         bos.flush();
         bos.close();
-
         return myCaptureFile.getAbsolutePath();
     }
 
