@@ -119,12 +119,12 @@
         Map<String, String> params = new HashMap<String, String>();
         params.put("name", "zhy");
         String url = mBaseUrl + "user!getUsers";
-        OkHttpUtils//
-                .post()//
-                .url(url)//
-//                .params(params)//
-                .build()//
-                .execute(new ListUserCallback()//
+        OkHttpUtils
+                .post()
+                .url(url)
+                .params(params)
+                .build()
+                .execute(new ListUserCallback()
                 {
                     @Override
                     public void onError(Call call, Exception e, int id)
