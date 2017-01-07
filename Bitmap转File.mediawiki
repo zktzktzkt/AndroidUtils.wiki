@@ -25,3 +25,14 @@
             return false;
         }
     }
+
+    public File saveFile(Bitmap bm, String fileName) throws IOException {// TODO: 2017/1/7
+        FileOutputStream fileOutputStream = openFileOutput(fileName, MODE_PRIVATE);
+        BufferedOutputStream bos = new BufferedOutputStream(fileOutputStream);
+        bm.compress(Bitmap.CompressFormat.JPEG, 100, bos);
+        bos.flush();
+        bos.close();
+        File file = new File(getFilesDir(), "head.jpg");
+        Log.e("myCaptureFile", file.getPath());
+        return file;
+    }
