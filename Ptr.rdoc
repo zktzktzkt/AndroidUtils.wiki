@@ -15,3 +15,9 @@ SpringView
 github   https://github.com/liaoinstan/SpringView 
 
 参考     https://github.com/liaoinstan/SpringView/blob/master/README_CN.md
+------------------------
+SwipeToLoadLayout
+
+github   https://github.com/Aspsine/SwipeToLoadLayout
+
+参考     http://www.jianshu.com/p/d69ae409a52c
